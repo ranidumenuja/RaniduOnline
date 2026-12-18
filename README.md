@@ -1,2 +1,0 @@
-# Ranidu-Online
-Online Store
