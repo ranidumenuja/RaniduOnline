@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://raniduonline.vercel.app/sitemap.xml
